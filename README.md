@@ -17,6 +17,14 @@ Launcher leggero per **box Android TV** (Android 7 e successivi), con radio inte
 
 L'app controlla da sola, una volta al giorno, se qui c'è una versione nuova (oppure dalla Radio: ⚙ → *Controlla aggiornamenti dell'app*): la scarica e chiede di installarla.
 
+## Note legali
+
+- LiteLauncher è un'app gratuita e non commerciale. Viene fornita **"così com'è", senza alcuna garanzia**: l'autore non risponde di danni o malfunzionamenti (vedi [LICENSE](LICENSE)).
+- Alcune funzioni (Libera RAM, Modalità TV, barra del volume nascosta) usano i permessi di root del box, se ci sono: usale sapendo che modificano impostazioni di sistema.
+- La Radio non trasmette né registra le radio: apre gli indirizzi pubblici degli stream indicati da [Radio Browser](https://www.radio-browser.info).
+- Nomi, marchi e loghi delle radio e delle app appartengono ai rispettivi proprietari. LiteLauncher **non è affiliato** a loro né approvato da essi. Se sei il titolare di un marchio e vuoi che venga tolto, apri una segnalazione in [Issues](https://github.com/nervino666/LiteLauncher/issues).
+- L'app non raccoglie dati personali.
+
 ---
 
-Autore: **Nervino666** · Licenza: **Apache 2.0**
+Autore: **Nervino666** · Licenza: **[Apache 2.0](LICENSE)**
