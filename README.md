@@ -7,6 +7,14 @@ Launcher leggero per **box Android TV** (Android 7 e successivi), con radio inte
 - Temi e sfondi, anche un'immagine personale
 - **Radio**: radio italiane per genere prese dall'elenco pubblico [Radio Browser](https://www.radio-browser.info), preferiti ⭐, ricerca 🔍, equalizzatore, effetti luce e VU meter, musica da chiavetta USB / micro SD
 
+## Schermate
+
+| Home | Tutte le app |
+|---|---|
+| ![Home](screenshots/01-home.png) | ![Tutte le app](screenshots/02-tutte-le-app.png) |
+| **Radio** | **Radio in onda** |
+| ![Radio](screenshots/03-radio.png) | ![Radio in onda](screenshots/04-radio-in-onda.png) |
+
 ## Installazione
 
 1. Scarica `LiteLauncher-x.xx.apk` dall'ultima versione in **[Releases](https://github.com/nervino666/LiteLauncher/releases/latest)**.
