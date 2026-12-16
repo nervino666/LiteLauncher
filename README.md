@@ -35,4 +35,4 @@ L'app controlla da sola, una volta al giorno, se qui c'è una versione nuova (op
 
 ---
 
-Autore: **Nervino666** · Licenza: **[Apache 2.0](LICENSE)**
+Autori: **Nervino666** e **Claude** (Anthropic) · Licenza: **[Apache 2.0](LICENSE)**
