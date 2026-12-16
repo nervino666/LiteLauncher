@@ -33,6 +33,13 @@ L'app controlla da sola, una volta al giorno, se qui c'è una versione nuova (op
 - Nomi, marchi e loghi delle radio e delle app appartengono ai rispettivi proprietari. LiteLauncher **non è affiliato** a loro né approvato da essi. Se sei il titolare di un marchio e vuoi che venga tolto, apri una segnalazione in [Issues](https://github.com/nervino666/LiteLauncher/issues).
 - L'app non raccoglie dati personali.
 
+## Contributor
+
+| | Chi | Cosa ha fatto |
+|:---:|---|---|
+| 🎧 | **[Nervino666](https://github.com/nervino666)** | Idea, progetto, scelte e prove sul box TV H96 PRO+ |
+| 🤖 | **Claude** ([Anthropic](https://www.anthropic.com)) | Scrittura del codice, del manuale e delle pagine, con Claude Code |
+
 ---
 
-Autori: **Nervino666** e **Claude** (Anthropic) · Licenza: **[Apache 2.0](LICENSE)**
+Autore: **Nervino666** · Licenza: **[Apache 2.0](LICENSE)**
