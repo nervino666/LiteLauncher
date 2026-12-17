@@ -1,0 +1,13 @@
+# LiteLauncher build artifacts
+*.apk
+*.idsig
+*.keystore
+build/
+gen/
+classes/
+dex/
+out/
+*.class
+*.jar
+.DS_Store
+Thumbs.db
