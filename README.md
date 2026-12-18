@@ -1,11 +1,33 @@
 # LiteLauncher
 
-Launcher leggero per **box Android TV** (Android 7 e successivi), con radio integrata.
+Launcher leggero per **box Android TV** (Android 7 e successivi), con radio e TV integrate.
 
 - Home con le app preferite, pagina con tutte le app, app nascoste
 - Libera RAM, Modalità TV, volume e spegnimento dal telecomando
 - Temi e sfondi, anche un'immagine personale
 - **Radio**: radio italiane per genere prese dall'elenco pubblico [Radio Browser](https://www.radio-browser.info), preferiti ⭐, ricerca 🔍, equalizzatore, effetti luce e VU meter, musica da chiavetta USB / micro SD
+- **TV**: canali in streaming da una lista M3U; di serie i canali italiani gratuiti e in chiaro raccolti da [iptv-org](https://github.com/iptv-org/iptv)
+
+## TV
+
+Dalla Home premi **TV**: a sinistra l'elenco dei canali, a destra l'anteprima del canale in onda.
+
+- La lista predefinita è quella pubblica dei **canali italiani gratuiti e in chiaro** di iptv-org (Rai, Mediaset, La7, emittenti locali…). Si riscarica da sola ogni 12 ore.
+- In **⚙** puoi aggiornare la lista, usarne un'altra (indirizzo di una lista M3U) o tornare a quella predefinita.
+- Gruppi (Notizie, Sport, Bambini, Musica…), ricerca 🔍 e preferiti ⭐.
+- All'apertura riparte l'ultimo canale guardato; se la Radio suona, si ferma.
+
+| Telecomando | Cosa fa |
+|---|---|
+| **OK** sull'elenco | Guarda il canale (di nuovo OK: schermo intero) |
+| **◀** sull'elenco | Va ai pulsanti Tutti, Cerca, ⚙, Home |
+| **▲ ▼** o **CH+ CH−** sul video | Canale precedente / successivo |
+| **◀ ▶** sul video | Mostra nome e logo del canale |
+| **OK** o **Indietro** sul video | Riapre l'elenco |
+| **Tasti numerici** | Vanno al canale con quel numero |
+| **MENU** o tieni premuto **OK** su un canale | Aggiunge o toglie dai preferiti ⭐ |
+
+Alcuni canali possono essere spenti o non disponibili in certi momenti: compare «Canale non disponibile ora» e si passa a un altro con ▲ ▼.
 
 ## Schermate
 
@@ -30,7 +52,8 @@ L'app controlla da sola, una volta al giorno, se qui c'è una versione nuova (op
 - LiteLauncher è un'app gratuita e non commerciale. Viene fornita **"così com'è", senza alcuna garanzia**: l'autore non risponde di danni o malfunzionamenti (vedi [LICENSE](LICENSE)).
 - Alcune funzioni (Libera RAM, Modalità TV, barra del volume nascosta) usano i permessi di root del box, se ci sono: usale sapendo che modificano impostazioni di sistema.
 - La Radio non trasmette né registra le radio: apre gli indirizzi pubblici degli stream indicati da [Radio Browser](https://www.radio-browser.info).
-- Nomi, marchi e loghi delle radio e delle app appartengono ai rispettivi proprietari. LiteLauncher **non è affiliato** a loro né approvato da essi. Se sei il titolare di un marchio e vuoi che venga tolto, apri una segnalazione in [Issues](https://github.com/nervino666/LiteLauncher/issues).
+- La TV non trasmette né registra i canali: apre gli indirizzi pubblici della lista scelta. LiteLauncher non fornisce liste a pagamento: se usi un'altra lista, usa solo canali che hai il diritto di guardare.
+- Nomi, marchi e loghi delle radio, dei canali e delle app appartengono ai rispettivi proprietari. LiteLauncher **non è affiliato** a loro né approvato da essi. Se sei il titolare di un marchio e vuoi che venga tolto, apri una segnalazione in [Issues](https://github.com/nervino666/LiteLauncher/issues).
 - L'app non raccoglie dati personali.
 
 ## Contributor
