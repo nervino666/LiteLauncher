@@ -2,7 +2,7 @@
 
 Launcher leggero per **box Android TV** (Android 7 e successivi), con radio e TV integrate.
 
-- Home con le app preferite, pagina con tutte le app, app nascoste, App recenti
+- Home con le app preferite, pagina con tutte le app, app nascoste, App recenti (chiudi un'app alla volta o tutte insieme)
 - In alto Wi-Fi, rete LAN e memoria esterna; pulsante **Espelli** per togliere in sicurezza chiavetta USB e micro SD
 - Libera RAM, Modalità TV, volume e spegnimento dal telecomando
 - Temi e sfondi con anteprime (anche due paesaggi nuragici e un'immagine personale); i pulsanti selezionati hanno un'aura luminosa
