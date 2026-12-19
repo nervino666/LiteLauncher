@@ -14,7 +14,8 @@ Dalla Home premi **TV**: a sinistra l'elenco dei canali, a destra l'anteprima de
 
 - La lista predefinita è quella pubblica dei **canali italiani gratuiti e in chiaro** di iptv-org (Rai, Mediaset, La7, emittenti locali…). Si riscarica da sola ogni 12 ore.
 - In **⚙** puoi aggiornare la lista, usarne un'altra (indirizzo di una lista M3U) o tornare a quella predefinita.
-- Gruppi (Notizie, Sport, Bambini, Musica…), ricerca 🔍 e preferiti ⭐.
+- Gruppi (Notizie, Sport, Bambini, Musica…), ricerca 🔍 con una tastiera da telecomando (tasti tondi e trasparenti, simboli e accenti) che filtra mentre scrivi, e preferiti ⭐.
+- **Equalizzatore 🎚** a 5 bande con preset per la TV: Dialoghi chiari, Film, Sport, Notiziari, Musica e concerti, Notte (bassi ridotti), Bassi potenziati, Personale. Il volume resta uguale anche con l'equalizzatore acceso.
 - **Guida TV (EPG)**: per i canali nazionali principali (Rai, Mediaset, La7, Nove, Real Time…) sotto il nome compare il programma in onda; nella barra in basso orario, avanzamento e programma dopo. Dati gratuiti di [epgshare01](https://epgshare01.online), aggiornati ogni 12 ore; in ⚙ si può usare un'altra guida XMLTV.
 - All'apertura riparte l'ultimo canale guardato; se la Radio suona, si ferma.
 
