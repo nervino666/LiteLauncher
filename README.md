@@ -15,6 +15,7 @@ Dalla Home premi **TV**: a sinistra l'elenco dei canali, a destra l'anteprima de
 - La lista predefinita è quella pubblica dei **canali italiani gratuiti e in chiaro** di iptv-org (Rai, Mediaset, La7, emittenti locali…). Si riscarica da sola ogni 12 ore.
 - In **⚙** puoi aggiornare la lista, usarne un'altra (indirizzo di una lista M3U) o tornare a quella predefinita.
 - Gruppi (Notizie, Sport, Bambini, Musica…), ricerca 🔍 e preferiti ⭐.
+- **Guida TV (EPG)**: per i canali nazionali principali (Rai, Mediaset, La7, Nove, Real Time…) sotto il nome compare il programma in onda; nella barra in basso orario, avanzamento e programma dopo. Dati gratuiti di [epgshare01](https://epgshare01.online), aggiornati ogni 12 ore; in ⚙ si può usare un'altra guida XMLTV.
 - All'apertura riparte l'ultimo canale guardato; se la Radio suona, si ferma.
 
 | Telecomando | Cosa fa |
@@ -27,6 +28,7 @@ Dalla Home premi **TV**: a sinistra l'elenco dei canali, a destra l'anteprima de
 | **OK** o **Indietro** sul video | Riapre l'elenco |
 | **Tasti numerici** | Vanno al canale con quel numero |
 | **MENU** o tieni premuto **OK** su un canale | Aggiunge o toglie dai preferiti ⭐ |
+| **▶** sull'elenco (o **GUIDE**) | Guida TV del canale (OK su un programma: descrizione) |
 
 Alcuni canali possono essere spenti o non disponibili in certi momenti: compare «Canale non disponibile ora» e si passa a un altro con ▲ ▼.
 
