@@ -21,8 +21,9 @@ Dalla Home premi **TV**: a sinistra l'elenco dei canali, a destra l'anteprima de
 |---|---|
 | **OK** sull'elenco | Guarda il canale (di nuovo OK: schermo intero) |
 | **◀** sull'elenco | Va ai pulsanti Tutti, Cerca, ⚙, Home |
-| **▲ ▼** o **CH+ CH−** sul video | Canale precedente / successivo |
-| **◀ ▶** sul video | Mostra nome e logo del canale |
+| **▲** o **CH+** sul video | Canale successivo |
+| **▼** o **CH−** sul video | Canale precedente |
+| **◀ ▶** sul video | Volume della TV (in basso: nome, segnale dello streaming e volume) |
 | **OK** o **Indietro** sul video | Riapre l'elenco |
 | **Tasti numerici** | Vanno al canale con quel numero |
 | **MENU** o tieni premuto **OK** su un canale | Aggiunge o toglie dai preferiti ⭐ |
@@ -36,6 +37,8 @@ Alcuni canali possono essere spenti o non disponibili in certi momenti: compare 
 | ![Home](screenshots/01-home.png) | ![Tutte le app](screenshots/02-tutte-le-app.png) |
 | **Radio** | **Radio in onda** |
 | ![Radio](screenshots/03-radio.png) | ![Radio in onda](screenshots/04-radio-in-onda.png) |
+| **TV: elenco dei canali** | **TV a schermo intero** |
+| ![TV](screenshots/05-tv.png) | ![TV a schermo intero](screenshots/06-tv-schermo-intero.png) |
 
 ## Installazione
 
