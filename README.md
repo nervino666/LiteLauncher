@@ -1,5 +1,9 @@
 # LiteLauncher
 
+[![Download](https://img.shields.io/github/downloads/nervino666/LiteLauncher/total?label=Download&color=orange)](https://github.com/nervino666/LiteLauncher/releases)
+[![Ultima versione](https://img.shields.io/github/v/release/nervino666/LiteLauncher?label=Versione)](https://github.com/nervino666/LiteLauncher/releases/latest)
+[![Licenza](https://img.shields.io/github/license/nervino666/LiteLauncher?label=Licenza)](LICENSE)
+
 Launcher leggero per **box Android TV** (Android 7 e successivi), con radio e TV integrate.
 
 - Home con le app preferite, pagina con tutte le app, app nascoste, App recenti (chiudi un'app alla volta o tutte insieme)
@@ -75,4 +79,4 @@ L'app controlla da sola, una volta al giorno, se qui c'è una versione nuova (op
 
 ---
 
-Autore: **Nervino666** · Licenza: **[Apache 2.0](LICENSE)**
+Autore: **Nervino666** · Licenza: **[Apache 2.0](LICENSE)** · Download: [![Download](https://img.shields.io/github/downloads/nervino666/LiteLauncher/total?label=&color=orange)](https://github.com/nervino666/LiteLauncher/releases)
