@@ -50,6 +50,14 @@ Alcuni canali possono essere spenti o non disponibili in certi momenti: compare 
 | ![Radio](screenshots/03-radio.png) | ![Radio in onda](screenshots/04-radio-in-onda.png) |
 | **TV: elenco dei canali** | **TV a schermo intero** |
 | ![TV](screenshots/05-tv.png) | ![TV a schermo intero](screenshots/06-tv-schermo-intero.png) |
+| **TV: impostazioni** | **TV: aspetto dei sottotitoli** |
+| ![TV: impostazioni](screenshots/07-tv-impostazioni.png) | ![Aspetto dei sottotitoli](screenshots/08-sottotitoli-aspetto.png) |
+| **Radio: impostazioni** | **Menu di un'app (tieni premuto OK)** |
+| ![Radio: impostazioni](screenshots/09-radio-impostazioni.png) | ![Menu di un'app](screenshots/10-menu-app.png) |
+| **Tema del launcher** | **Scegli lo sfondo** |
+| ![Tema](screenshots/11-tema.png) | ![Sfondi](screenshots/12-sfondi.png) |
+| **App recenti** | |
+| ![App recenti](screenshots/13-app-recenti.png) | |
 
 ## Installazione
 
