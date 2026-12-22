@@ -10,6 +10,7 @@ Launcher leggero per **box Android TV** (Android 7 e successivi), con radio e TV
 - In alto Wi-Fi, rete LAN e memoria esterna; pulsante **Espelli** per togliere in sicurezza chiavetta USB e micro SD
 - Libera RAM, Modalità TV, volume e spegnimento dal telecomando
 - Tieni premuto OK (o MENU) su un'app: menu a griglia per spostarla, toglierla dalla Home, nasconderla, disinstallarla…; la scelta si conferma con OK
+- Menu **Info**: aggiornamenti, manuali d'uso di LiteLauncher, Radio e TV (si leggono anche senza internet), autore e licenza
 - Temi e sfondi con anteprime (anche due paesaggi nuragici e un'immagine personale); i pulsanti selezionati hanno un'aura luminosa
 - **Radio**: radio italiane per genere prese dall'elenco pubblico [Radio Browser](https://www.radio-browser.info), preferiti ⭐, ricerca 🔍, equalizzatore, effetti luce e VU meter, musica da chiavetta USB / micro SD
 - **TV**: canali in streaming da una lista M3U; di serie i canali italiani gratuiti e in chiaro raccolti da [iptv-org](https://github.com/iptv-org/iptv)
@@ -56,8 +57,10 @@ Alcuni canali possono essere spenti o non disponibili in certi momenti: compare 
 | ![Radio: impostazioni](screenshots/09-radio-impostazioni.png) | ![Menu di un'app](screenshots/10-menu-app.png) |
 | **Tema del launcher** | **Scegli lo sfondo** |
 | ![Tema](screenshots/11-tema.png) | ![Sfondi](screenshots/12-sfondi.png) |
-| **App recenti** | |
-| ![App recenti](screenshots/13-app-recenti.png) | |
+| **App recenti** | **Menu Info** |
+| ![App recenti](screenshots/13-app-recenti.png) | ![Menu Info](screenshots/14-info.png) |
+| **Manuali d'uso dentro l'app** | |
+| ![Manuale della TV](screenshots/15-manuale-tv.png) | |
 
 ## Installazione
 
@@ -67,7 +70,7 @@ Alcuni canali possono essere spenti o non disponibili in certi momenti: compare 
 
 ## Aggiornamenti
 
-L'app controlla da sola, una volta al giorno, se qui c'è una versione nuova (oppure dalla Radio: ⚙ → *Controlla aggiornamenti dell'app*): la scarica e chiede di installarla.
+L'app controlla da sola, una volta al giorno, se qui c'è una versione nuova (oppure dalla Home: **Info** → *Controlla aggiornamenti dell'app*): la scarica e chiede di installarla.
 
 ## Note legali
 
